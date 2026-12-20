@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agami Generation | Shape Your Tomorrow</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Scroll Progress Bar (Animated via JS) -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- ============================================
+       NAVIGATION BAR
+       ============================================ -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <!-- Replace .logo-mark with <img src="logo.png" alt="Agami Generation"> -->
+      <a href="#home" class="brand">
+        <img src="images/logo.JPEG" alt="Agami Generation logo" class="logo-img" />
+        <span class="brand-text">AGAMI <strong>GENERATION</strong></span>
+      </a>
+
+      <!-- Navigation Links -->
+      <nav class="nav-links" id="navLinks">
+        <a href="#pillars">Pillars</a>
+        <a href="#reviews">Achievements</a>
+        <a href="#team">Founders</a>
+        <a href="#resources">Resources</a>
+        <a href="#contact" class="btn btn-sm btn-primary">Connect</a>
+      </nav>
+
+      <!-- Right Controls: Dark/Light Toggle + Mobile Menu -->
+      <div class="nav-controls">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark or light mode" title="Toggle theme">
+          <span class="icon-sun">☀️</span>
+          <span class="icon-moon">🌙</span>
+        </button>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============================================
+       HERO SECTION (BACKGROUND IMAGE + TYPING EFFECT)
+       To use your own Facebook cover image, change the URL in style.css (.hero-bg)
+       ============================================ -->
+  <section class="hero" id="home">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="hero-overlay" aria-hidden="true"></div>
+    <div class="hero-glow" aria-hidden="true"></div>
+
+    <div class="container hero-grid">
+      <div class="hero-content fade-in">
+        <span class="badge">
+          <span class="badge-dot"></span> Study Abroad · Career · Lifestyle
+        </span>
+        <h1>
+          Shape Your <br />
+          <span class="gradient-text typing-text" id="typingText">Tomorrow</span><span class="cursor">|</span>
+        </h1>
+        <p class="hero-subtitle">
+          A modern platform helping students and young professionals navigate global
+          education, build standout careers, and live with clear long-term vision.
+        </p>
+        <div class="hero-actions">
+          <a href="#reviews" class="btn btn-primary">Explore Achievements →</a>
+          <a href="#team" class="btn btn-glass">Meet the Founders</a>
+        </div>
+      </div>
+
+      <!-- Right-side Floating Glass Card with Animated Counters -->
+      <div class="hero-visual fade-in">
+        <div class="glass-card tilt-card">
+          <div class="bento-top">
+            <span class="visual-badge">AGAMI GENERATION</span>
+            <span class="live-pill"><span class="pulse-dot"></span> Global Network</span>
+          </div>
+          <h3>Learn Beyond Borders</h3>
+          <p>Structured roadmaps, honest study-abroad insights, and career frameworks built for real outcomes.</p>
+
+          <div class="mini-stats">
+            <div class="stat-box">
+              <strong class="counter" data-target="5">0</strong>
+              <span>Core Pillars</span>
+            </div>
+            <div class="stat-box">
+              <strong class="counter" data-target="3">0</strong>
+              <span>Co-Founders</span>
+            </div>
+            <div class="stat-box">
+              <strong class="counter" data-target="100" data-suffix="%">0</strong>
+              <span>Actionable</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       CORE PILLARS SECTION
+       ============================================ -->
+  <section class="section section-alt" id="pillars">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-tag">What We Do</span>
+        <h2>Our Core Pillars</h2>
+        <p>Five focused areas designed to take you from planning to real-world execution.</p>
+      </div>
+
+      <div class="pillars-grid">
+        <article class="card tilt-card fade-in">
+          <div class="card-icon">01</div>
+          <h3>Abroad Study & Education</h3>
+          <p>University selection, application checklists, motivation letters, scholarships, and visa prep.</p>
+        </article>
+
+        <article class="card tilt-card fade-in">
+          <div class="card-icon">02</div>
+          <h3>Career Growth</h3>
+          <p>CV structure, portfolio projects, internships, and navigating modern international job markets.</p>
+        </article>
+
+        <article class="card tilt-card fade-in">
+          <div class="card-icon">03</div>
+          <h3>Lifestyle</h3>
+          <p>Budgeting abroad, productive routines, and adapting smoothly to a new country and culture.</p>
+        </article>
+
+        <article class="card tilt-card fade-in">
+          <div class="card-icon">04</div>
+          <h3>Future Vision & Goals</h3>
+          <p>Setting realistic milestones and turning long-term ambition into a clear step-by-step plan.</p>
+        </article>
+
+        <article class="card tilt-card fade-in">
+          <div class="card-icon">05</div>
+          <h3>Continuous Learning</h3>
+          <p>Curated technical skills, language learning tips, and practical tools that compound over time.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       STUDENT & CLIENT REVIEWS / ACHIEVEMENTS
+       ============================================ -->
+  <section class="section" id="reviews">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-tag">Success Stories</span>
+        <h2>Reviews & Achievements</h2>
+        <p>Real milestones from students and mentees we have guided through applications, careers, and relocation.</p>
+      </div>
+
+      <div class="reviews-grid">
+        <article class="review-card tilt-card fade-in">
+          <div class="review-top">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <span class="achievement-badge">🎓 Admitted · Germany</span>
+          </div>
+          <p class="review-quote">
+            "The feedback on my motivation letter and application timeline helped me stay organized and avoid costly mistakes. I finally got admitted to my target university!"
+          </p>
+          <div class="reviewer">
+            <div class="avatar-circle">S1</div>
+            <div>
+              <h4>Student Name 1</h4>
+              <span>B.Sc. Student · Hochschule Rhein-Waal</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="review-card tilt-card fade-in">
+          <div class="review-top">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <span class="achievement-badge">💼 First Tech Internship</span>
+          </div>
+          <p class="review-quote">
+            "From structuring my GitHub projects to sharpening my CV, the guidance gave me the clarity I needed to land my first remote role."
+          </p>
+          <div class="reviewer">
+            <div class="avatar-circle">S2</div>
+            <div>
+              <h4>Client / Mentee Name 2</h4>
+              <span>Junior Developer · Data & AI</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="review-card tilt-card fade-in">
+          <div class="review-top">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <span class="achievement-badge">✈️ Relocation Complete</span>
+          </div>
+          <p class="review-quote">
+            "Having an honest checklist for my first 30 days—housing, budgeting, and daily routines—made moving to a new country feel manageable instead of overwhelming."
+          </p>
+          <div class="reviewer">
+            <div class="avatar-circle">S3</div>
+            <div>
+              <h4>Student Name 3</h4>
+              <span>International Student · Europe</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       FOUNDERS / TEAM (3 PEOPLE)
+       Replace initials with <img src="founder1.jpg" alt="Name">
+       ============================================ -->
+  <section class="section section-alt" id="team">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-tag">The Team</span>
+        <h2>Meet the Founders</h2>
+        <p>Three minds behind Agami Generation—sharing practical experience in study abroad, career building, and digital growth.</p>
+      </div>
+
+      <div class="team-grid">
+        <article class="team-card tilt-card fade-in">
+          <div class="team-photo"><span>F1</span></div>
+          <div class="team-info">
+            <span class="team-role">Co-Founder · Strategy & Tech</span>
+            <h3>Wasif Hossain</h3>
+            <p class="team-bio">
+              Focused on AI, engineering, and study-abroad pathways in Germany. Builds practical frameworks and guides for students.
+            </p>
+            <div class="team-socials">
+              <a href="#">LinkedIn</a>
+              <a href="#">Facebook</a>
+              <a href="mailto:agamigeneration@gmail.com">Email</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="team-card tilt-card fade-in">
+          <div class="team-photo"><span>F2</span></div>
+          <div class="team-info">
+            <span class="team-role">Co-Founder · Content & Community</span>
+            <h3>Hasibul Hasan</h3>
+            <p class="team-bio">
+              Leads storytelling, social media growth, and community Q&A across Facebook, Instagram, Telegram, and WhatsApp.
+            </p>
+            <div class="team-socials">
+              <a href="#">LinkedIn</a>
+              <a href="#">Instagram</a>
+              <a href="mailto:agamigeneration@gmail.com">Email</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="team-card tilt-card fade-in">
+          <div class="team-photo"><span>F3</span></div>
+          <div class="team-info">
+            <span class="team-role">Co-Founder · Career & Mentorship</span>
+            <h3>Hasibul Hasan</h3>
+            <p class="team-bio">
+              Helps students and young professionals refine their CVs, portfolios, and long-term career roadmaps with clarity.
+            </p>
+            <div class="team-socials">
+              <a href="#">LinkedIn</a>
+              <a href="#">Facebook</a>
+              <a href="mailto:agamigeneration@gmail.com">Email</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       RESOURCES / FEATURED GUIDES
+       ============================================ -->
+  <section class="section" id="resources">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-tag">Guides & Updates</span>
+        <h2>Featured Resources</h2>
+        <p>Filter by topic to explore checklists, breakdowns, and community guides.</p>
+      </div>
+
+      <div class="filter-bar fade-in">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="study">Study Abroad</button>
+        <button class="filter-btn" data-filter="career">Career</button>
+        <button class="filter-btn" data-filter="lifestyle">Lifestyle</button>
+      </div>
+
+      <div class="resources-grid" id="resourcesGrid">
+        <article class="resource-card tilt-card fade-in" data-category="study">
+          <span class="tag">Study Abroad</span>
+          <h3>University Application Checklist</h3>
+          <p>A clean timeline covering transcripts, motivation letters, language tests, and visa prep.</p>
+          <a href="#contact" class="text-link">Request Guide →</a>
+        </article>
+
+        <article class="resource-card tilt-card fade-in" data-category="career">
+          <span class="tag">Career</span>
+          <h3>Building a Modern Student Portfolio</h3>
+          <p>How to structure projects, LinkedIn, and GitHub so recruiters notice your work.</p>
+          <a href="#contact" class="text-link">Read More →</a>
+        </article>
+
+        <article class="resource-card tilt-card fade-in" data-category="lifestyle">
+          <span class="tag">Lifestyle</span>
+          <h3>First 30 Days Moving Abroad</h3>
+          <p>Practical tips for housing, budgeting, daily routines, and settling into a new city.</p>
+          <a href="#contact" class="text-link">Explore Tips →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       CONTACT & COMMUNITY
+       ============================================ -->
+  <section class="section section-alt" id="contact">
+    <div class="container contact-grid">
+      <div class="contact-info fade-in">
+        <span class="section-tag">Connect With Us</span>
+        <h2>Let's Shape Your Tomorrow</h2>
+        <p>Have a question about study abroad, career paths, or collaborations? Reach out directly or join our community channels.</p>
+
+        <div class="contact-links">
+          <a href="mailto:agamigeneration@gmail.com" class="contact-item">
+            <span class="contact-label">Email</span>
+            <strong>agamigeneration@gmail.com</strong>
+          </a>
+          <div class="social-row">
+            <a href="#" class="social-pill">Facebook</a>
+            <a href="#" class="social-pill">Instagram</a>
+            <a href="#" class="social-pill">Telegram</a>
+            <a href="#" class="social-pill">WhatsApp</a>
+          </div>
+        </div>
+      </div>
+
+      <form class="contact-form fade-in" id="contactForm">
+        <div class="form-group">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" placeholder="Your name" required />
+        </div>
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" placeholder="you@example.com" required />
+        </div>
+        <div class="form-group">
+          <label for="topic">Topic</label>
+          <select id="topic">
+            <option value="Study Abroad">Abroad Study & Education</option>
+            <option value="Career">Career Guidance</option>
+            <option value="Lifestyle">Lifestyle & Vision</option>
+            <option value="Collaboration">Collaboration / Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" rows="4" placeholder="How can we help?" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+        <p class="form-status" id="formStatus"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ============================================
+       FOOTER
+       ============================================ -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <strong>AGAMI <span class="accent">GENERATION</span></strong>
+        <p>Shape Your Tomorrow.</p>
+      </div>
+      <p class="copyright">
+        © <span id="year"></span> Agami Generation. All rights reserved.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+  <!-- External JS -->
+  <script src="script.js"></script>
+</body>
+</html>
